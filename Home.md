@@ -1,4 +1,4 @@
-**Window10 Dev setup SOP**
+**Window10 TypeScript Dev setup SOP**
 
 1. Check node already install or not:
 * **node --version**
